@@ -7,14 +7,20 @@
     <title>Consumo de APIs</title>
     <!-- Incluyendo axios para poderlo utilizar-->
     <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+    <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
-    <h1>Información de Personajes</h1>
-    <button id="fetch-btn">Obtener con Fetch</button>
-    <button id="axios-btn">Obtener con Axios</button>
-    <div id="data-container"></div>
-    <script src="app.js"></script>
+    <div class="header">
+        <h1>The Rick and Morty</h1>
+        <h2>Información de Personajes</h2>
+        <div class="contenedor-botones">
+            <button id="fetch-btn">Obtener con Fetch</button>
+            <button id="axios-btn">Obtener con Axios</button>
+        </div>
+    </div>
+    <div id="data-container" class="contenedor-datos"></div>
+    <script src="script.js"></script>
 </body>
 
 </html>
